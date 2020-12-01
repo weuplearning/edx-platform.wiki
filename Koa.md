@@ -4,7 +4,7 @@ Qualif (accessible en interne seulement) : koa.qualif.dev
 
 Pprod (visible sur internet) : koa.preprd.website
 
-Prod (visible sur internet) : koa.weup.in
+Prod (visible sur internet) : weup.in
 
 
 ## Dépendances Python
