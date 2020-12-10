@@ -16,8 +16,15 @@ Create your app migrations with **makemigrations** command :\
 For example, if you modified a model from 'student' app :\
 `./manage.py lms makemigrations student --settings=devstack_docker`
 
-Once your migration have successfully been created, you need to run it with **migrate** command:\
+**Make sure** your migration have **successfully** been created, then run it with **migrate** command:\
 `./manage.py lms migrate <app_name> --settings=devstack_docker`
+
+If your migration has been successfully run, you should get a similar log:
+
+_Operations to perform:_\
+_Apply all migrations: <app_name>_\
+_Running migrations:_\
+_Applying <app_name>.<migration_name>... **OK**_
  
 ## On production
 
@@ -31,6 +38,16 @@ Create your app migrations with **makemigrations** command :\
 For example, if you modified a model from 'student' app :\
 `./manage.py lms makemigrations student --settings=aws`
 
-Once your migration have successfully been created, you need to run it with **migrate** command:\
+**Make sure** your migration have **successfully** been created, then run it with **migrate** command:\
 `./manage.py lms migrate <app_name> --settings=aws`
+
+If your migration has been successfully run, you should get a similar log:
+
+_Operations to perform:_\
+_Apply all migrations: <app_name>_\
+_Running migrations:_\
+_Applying <app_name>.<migration_name>... **OK**_
+
+
+
  
