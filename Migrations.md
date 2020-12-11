@@ -33,13 +33,13 @@ _Applying <app_name>.<migration_name>... **OK**_
 `cd ~/edx-platform`
 
 Create your app migrations with **makemigrations** command :\
-`./manage.py lms makemigrations <app_name> --settings=aws`
+`./manage.py lms makemigrations <app_name> --settings=production`
 
 For example, if you modified a model from 'student' app :\
-`./manage.py lms makemigrations student --settings=aws`
+`./manage.py lms makemigrations student --settings=production`
 
 **Make sure** your migration have **successfully** been created, then run it with **migrate** command:\
-`./manage.py lms migrate <app_name> --settings=aws`
+`./manage.py lms migrate <app_name> --settings=production`
 
 If your migration has been successfully run, you should get a similar log:
 
