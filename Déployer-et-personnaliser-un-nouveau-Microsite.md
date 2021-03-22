@@ -32,6 +32,6 @@ _Il est donc possible de personnaliser le style, les templates et images d'un mi
 * Il est possible d'overrider les valeurs de ces variables par de nouvelles couleurs / fonts en éditant ce fichier : \
 `/edx/app/edxapp/edx-platform/lms/static/sass/partials/lms/theme/_variables.scss`
 
-* Cependant, afin de n'appliquer ces modifications qu'a un seul thème, 
-
-
+* Cependant, afin de n'appliquer ces modifications qu'au thème concerné, il est possible de recréer cette arborescence de la manière suivante : \
+ `/edx/app/edxapp/edx-themes/<microsite_name>/lms/static/sass/partials/lms/theme_variables.scss`
+_Exemple avec le microsite [bmd](https://github.com/weuplearning/edx-themes/blob/bmd/lms/static/sass/partials/lms/theme/_variables.scss)_
