@@ -5,7 +5,7 @@
 `sudo ./deploySSL_v2.sh <platform_ip> https <microsite_name>.<platform_domain> www.<microsite_name>.<platform_domain>`
 
 Par exemple, pour créer une plateforme nommée _Yoann_ sur qualif:
-`sudo ./deploySSL_v2.sh 178.33.109.213 https yoann.koa.qualif.dev www.yoann.koa.qualif.dev`
+`sudo ./deploySSL_v2.sh 178.33.109.213 https loveboating.koa.qualif.dev www.loveboating.koa.qualif.dev`
 
 #### 2. Créer le dossier dans edx-themes :
 `mkdir /edx/app/edxapp/edx-themes/<microsite_name>`
