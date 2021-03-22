@@ -15,3 +15,15 @@ _En s'inspirant de microsites existants._
 * SiteConfiguration
 * Site
 * SiteTheme
+
+### Personnalisation du microsite (theming):
+[Documentation Open EDX](https://edx.readthedocs.io/projects/edx-installing-configuring-and-running/en/open-release-koa.master/configuration/changing_appearance/theming/create_theme.html)
+
+* Se rendre dans le thème du microsite, précédemment créé : \
+`cd /edx/app/edxapp/edx-themes/<microsite_name>`
+
+_Il est donc possible de personnaliser le style, les templates et images a partir de ce dossier, en respectant certaines règles._
+
+#### 1. Personnalisation des couleurs / fonts / images :
+
+
