@@ -22,8 +22,16 @@ _En s'inspirant de microsites existants._
 * Se rendre dans le thème du microsite, précédemment créé : \
 `cd /edx/app/edxapp/edx-themes/<microsite_name>`
 
-_Il est donc possible de personnaliser le style, les templates et images a partir de ce dossier, en respectant certaines règles._
+_Il est donc possible de personnaliser le style, les templates et images d'un microsite a partir de ce dossier, en respectant certaines règles d'arborescence._
 
 #### 1. Personnalisation des couleurs / fonts / images :
+
+* Les fonts et couleurs sont déclarées dans des variables _.scss_ au sein du fichier suivant: \
+`/edx/app/edxapp/edx-platform/lms/static/sass/partials/lms/theme/_variables-v1.scss`
+
+* Il est possible d'overrider les valeurs de ces variables par de nouvelles couleurs / fonts en éditant ce fichier : \
+`/edx/app/edxapp/edx-platform/lms/static/sass/partials/lms/theme/_variables.scss`
+
+* Cependant, afin de n'appliquer ces modifications qu'a un seul thème, 
 
 
