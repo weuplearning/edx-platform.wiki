@@ -25,6 +25,7 @@ _En s'inspirant de microsites existants._
 _Il est donc possible de personnaliser le style, les templates et images d'un microsite a partir de ce dossier, en respectant certaines règles d'arborescence._
 
 #### 1. Personnalisation des couleurs / fonts / images :
+_Documentation sur le theming [Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/theming/)_
 
 * Les fonts et couleurs sont déclarées dans des variables _.scss_ au sein du fichier suivant: \
 `/edx/app/edxapp/edx-platform/lms/static/sass/partials/lms/theme/_variables-v1.scss`
