@@ -40,6 +40,13 @@ _Exemple avec le microsite [bmd](https://github.com/weuplearning/edx-themes/blob
 * Toute modification de fichiers scss, impliquera une compilation de ces fichiers en css : \
 _Il est possible de compiler uniquement les statics du microsite en question via le paramètre `--themes`_
 
-`sudo -H -u edxapp bash`
-`cd ~/edx-platform`
-`paver update_assets lms --settings=production --themes=<microsite_name>`
+`sudo -H -u edxapp bash`\
+`cd ~/edx-platform`\
+`paver update_assets lms --settings=production --themes=<microsite_name>`\
+`exit`
+`sudo /edx/bin/supervisor restart lms:`
+
+* L'ajout de nouvelles images se fait dans le dossier suivant:
+`/edx/app/edxapp/edx-themes/<microsite_name>/lms/static/images`
+
+_Et nécessite également une compilation._
