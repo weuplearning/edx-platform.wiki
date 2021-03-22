@@ -55,8 +55,8 @@ _Et nécessite également une compilation._
 
 * Les templates a modifier doivent être places dans le dossier `/edx/app/edxapp/edx-themes/<microsite_name>/lms/templates`, en respectant leur arborescence depuis le dossier templates du fichier original:
 
-Par exemple, pour modifier le fichier :
+Par exemple, pour modifier le fichier : \
 `/edx/app/edxapp/edx-platform/openedx/features/course_experience/templates/course_experience/course-home-fragment.html`
 
-Il suffit de créer le fichier:
+Il suffit de créer le fichier: \
 `/edx/app/edxapp/edx-themes/<microsite_name>/lms/templates/course_experience/course-home-fragment.html`
