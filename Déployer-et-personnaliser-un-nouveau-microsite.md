@@ -34,7 +34,7 @@ _Documentation sur le theming [Bootstrap](https://getbootstrap.com/docs/4.1/gett
 `/edx/app/edxapp/edx-platform/lms/static/sass/partials/lms/theme/_variables.scss`
 
 * Cependant, afin de n'appliquer ces modifications **qu'au microsite concerné**, il est possible de recréer cette arborescence de la manière suivante : \
- `/edx/app/edxapp/edx-themes/<microsite_name>/lms/static/sass/partials/lms/theme_variables.scss`
+ `/edx/app/edxapp/edx-themes/<microsite_name>/lms/static/sass/partials/lms/theme/_variables.scss`
 
 _Exemple avec le microsite [bmd](https://github.com/weuplearning/edx-themes/blob/bmd/lms/static/sass/partials/lms/theme/_variables.scss)_
 
@@ -44,7 +44,7 @@ _Il est possible de compiler uniquement les statics du microsite en question via
 `sudo -H -u edxapp bash`\
 `cd ~/edx-platform`\
 `paver update_assets lms --settings=production --themes=<microsite_name>`\
-`exit`
+`exit`\
 `sudo /edx/bin/supervisor restart lms:`
 
 * L'ajout de nouvelles images se fait dans le dossier suivant:
