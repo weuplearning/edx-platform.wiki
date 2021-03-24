@@ -8,7 +8,11 @@ Par exemple, pour créer une plateforme nommée _Loveboating_ sur qualif:
 `sudo ./deploySSL_v2.sh 178.33.109.213 https loveboating.koa.qualif.dev www.loveboating.koa.qualif.dev`
 
 #### 2. Créer le dossier dans edx-themes :
-`mkdir /edx/app/edxapp/edx-themes/<microsite_name>`
+`mkdir /edx/app/edxapp/edx-themes/<microsite_name>`\
+`cd /edx/app/edxapp/edx-themes/<microsite_name>`\
+`git init`\
+`sudo git remote add origin https://github.com/weuplearning/edx-themes.git`\
+`sudo git checkout -b <microsite_name>`
 
 #### 3. Depuis l'admin Django, créer les instances suivantes :
 _En s'inspirant de microsites existants._
