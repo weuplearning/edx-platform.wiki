@@ -16,8 +16,8 @@ Par exemple, pour créer une plateforme nommée _Loveboating_ sur qualif:
 
 #### 3. Depuis l'admin Django, créer les instances suivantes :
 _En s'inspirant de microsites existants._
-* SiteConfiguration
 * Site
+* SiteConfiguration
 * SiteTheme
 
 ### Personnalisation du microsite (theming):
