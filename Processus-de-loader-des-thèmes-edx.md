@@ -29,7 +29,7 @@ Et récupérer une string correspondant au contenu du template html dans la vari
 ` source_patch = open(origin_patch).read()`
 
 On return le resultat de ces 2 variables sous forme de tuple dans un `try/except`
-Si une erreur est levée (au cas où par exemple le template n'existe pas dans le dossier spécifié, car sur koa on ne recrée pas l'ensemble des templates html à la création d'un microsite contrairement à ce qui se faisait sur ficus) on return le tuples des valeurs d'origine de la méthode (qui était finalement opérationnelle dans la majorité des cas de figure) :+1: 
+Si une erreur est levée (au cas où par exemple le template n'existe pas dans le dossier spécifié, car sur koa on ne recrée pas l'ensemble des templates html à la création d'un microsite contrairement à ce qui se faisait sur ficus) on return le tuples des valeurs d'origine de la méthode (qui était finalement opérationnelle dans la majorité des cas de figure) :
 
 ` return self.base_loader.get_contents(origin), origin # old version dimitri:19/05/2021`
 
