@@ -6,7 +6,7 @@ ou
 Au chargement de la page à l'url :  `https://<microsite>.koa.qualif.dev/courses/<course_id>/course/`
 On remarquait que le template `course-home-fragment.htm`l chargé n'était pas toujours celui correspondant au microsite (ex : le template course-home-fragment de likincities était chargé lorsqu'on se rendait sur l'url : `https://bmd.koa.qualif.dev/courses/course-v1:bmd+bmd001+SP/course/`
 
-## Probleme
+## Origine du problème
 Le problème se trouve dans le fichier `makoloader.py` situé dans :
 ` /edx/app/edxapp/edx-platform/common/djangoapps/edxmako/`
 
