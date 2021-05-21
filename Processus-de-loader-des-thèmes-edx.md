@@ -1,16 +1,25 @@
-Description
-
 Un problème a été identifié sur le fichier course-home-fragment.html situé dans 
 Au chargement de la page à l'url :  
-On remarquait que le template course-home-fragment.html chargé n'était pas toujours celui correspondant au microsite (ex : le template course-home-fragment de likincities était chargé sur la page 
+On remarquait que le template course-home-fragment.html chargé n'était pas toujours celui correspondant au microsite (ex : le template course-home-fragment de likincities était chargé lorsqu'on se rendait sur l'url :
 
-Fix (temporaire)
-Le soucis de mauvais fichier pas résolu. Par contre fix permet de récupérer 
+Probleme
+Le problème se situe dans le fichier makoloader.py situé dans :
+ /edx/app/edxapp/edx-platform/common/djangoapps/edxmako/
 
-try except 
-dans le ca sou le fichier existe pas 
+dans la méthode load_template_source
+ for origin in self.base_loader.get_template_sources(template_name):
+https://docs.djangoproject.com/fr/3.2/ref/templates/api/
+origin renvoit un chemin d'accés aléatoire
 
+fix
+recréer un chemin d'accès dans le même format en utilisant la méthode get_theme_template_sources()
+methode qu'on trouve dans le repo edx
 
-A surveiller
+origin_patch = self.base_loader.get_theme_template_sources()[0] + "/" + template_name
 
-peut être ailleurs
+ source_patch = open(origin_patch).read()
+récupère une string correspondant au contenu du template html
+
+On return le resultat de ces 2 variables sous forme de tuple dans un try except
+Si une erreur est levée (au cas où par exemple le template n'existe pas dans le dossier spécifié, car sur koa on ne recrée pas l'ensemble des templates html à la création d'un microsite contrairement à ce qui se faisait sur ficus) on return le tuples des valeurs d'origine de la méthode (qui était finalement opérationnelle dans la majorité des cas de figure)
+
