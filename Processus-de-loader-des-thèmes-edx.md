@@ -18,16 +18,20 @@ dans la méthode `load_template_source()`
 La variable `origin` renvoit un chemin d'accés aléatoire.
 
 ## Fix
-recréer un chemin d'accès dans le même format en utilisant la méthode get_theme_template_sources()
-methode qu'on trouve dans le repo edx
+recréer un chemin d'accès dans la variable `origin_patch` dans le même format en utilisant plutôt la méthode `get_theme_template_sources()`
+methode qu'on trouve dans le repo edx :
+` /edx/app/edxapp/edx-platform/openedx/core/djangoapps/theming/template_loaders.py`
 
-origin_patch = self.base_loader.get_theme_template_sources()[0] + "/" + template_name
+`origin_patch = self.base_loader.get_theme_template_sources()[0] + "/" + template_name`
 
- source_patch = open(origin_patch).read()
-récupère une string correspondant au contenu du template html
+Et récupérer une string correspondant au contenu du template html dans la variable `source_patch`
 
-On return le resultat de ces 2 variables sous forme de tuple dans un try except
-Si une erreur est levée (au cas où par exemple le template n'existe pas dans le dossier spécifié, car sur koa on ne recrée pas l'ensemble des templates html à la création d'un microsite contrairement à ce qui se faisait sur ficus) on return le tuples des valeurs d'origine de la méthode (qui était finalement opérationnelle dans la majorité des cas de figure)
+` source_patch = open(origin_patch).read()`
+
+On return le resultat de ces 2 variables sous forme de tuple dans un `try/except`
+Si une erreur est levée (au cas où par exemple le template n'existe pas dans le dossier spécifié, car sur koa on ne recrée pas l'ensemble des templates html à la création d'un microsite contrairement à ce qui se faisait sur ficus) on return le tuples des valeurs d'origine de la méthode (qui était finalement opérationnelle dans la majorité des cas de figure) :+1: 
+
+` return self.base_loader.get_contents(origin), origin # old version dimitri:19/05/2021`
 
 **Numéro de commit :** 1b026852af07e088b8285a3ddd6014c12113d623
 
