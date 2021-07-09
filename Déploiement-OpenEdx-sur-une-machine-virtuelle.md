@@ -64,7 +64,9 @@ Sinon, il faut installer OpenSSH à la main sur le serveur
 
 Pour se connecter directement avec le nom de la VM (ex ssh koa-prod-8) :  
 
-`nano ~/.ssh/config` et créer le fichier de configuration
+`nano ~/.ssh/config` et créer le fichier de configuration  
+
+## Installation
 
 Une fois connecté à la VM en SSH, suivre les différentes étapes sur ce lien : [documentation officielle](https://openedx.atlassian.net/wiki/spaces/OpenOPS/pages/1969455764/Koa+Native+Open+edX+platform+Ubuntu+20.04+64+bit+Installation)  
 
