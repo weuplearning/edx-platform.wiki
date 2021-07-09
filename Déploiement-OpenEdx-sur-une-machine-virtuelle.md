@@ -9,7 +9,7 @@
 * Memory : **Memory (MiB)** : 10240
 * Network : **Bridge** : vmbr2 + **DECOCHER LE FIREWALL** (pour l'instant)
 
-* ## Lancement de la VM
+## Lancement de la VM
 * Clic droit sur la VM dans Proxmox : start
 * Selectionner la console de la VM : 
 
