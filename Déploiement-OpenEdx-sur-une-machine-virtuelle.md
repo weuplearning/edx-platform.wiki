@@ -75,7 +75,15 @@ _L'installation dure environ 1 heure_
 ### Erreur tmux
 L'installation dans un tmux peut poser des soucis à l'installation ! Si c'est le cas refaire l'installation sans tmux.
 
+### Erreur "No space left on device"
+`df -h` dans le terminal pour connaitre l'espace disque
+Si :
+/dev/mapper/ubuntu--vg-ubuntu--lv   49G   23G   24G  100% /
 
+Etendre l'espace disque avec la commande suivante :  
+
+`sudo lvextend -rl +100%FREE /dev/mapper/ubuntu--vg-ubuntu--lv`  
+[détails sur stackoverflow](https://askubuntu.com/questions/1090773/understanding-free-space-volumes-on-ubuntu)
 
 
 ***
@@ -103,9 +111,9 @@ La procédure décrite dans [méthodes utiles :  Set https on a dev server](http
 
 1. Tester la connexion avec l'url renseignée lors du déploiement
 2. Vérification des modules
-3. Création d'un compte superutilisateur
+3. Création d'un compte superutilisateur, et test de connex
 
-Etape III et IV de [l'installation pas à pas](https://blog.lawrencemcdaniel.com/open-edx-installation/#1)
+=> Etape III et IV de [l'installation pas à pas](https://blog.lawrencemcdaniel.com/open-edx-installation/#1)
 
 
 
