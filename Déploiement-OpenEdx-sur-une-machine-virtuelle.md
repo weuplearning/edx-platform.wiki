@@ -47,7 +47,7 @@ Puis **Reboot now**
 
 ## Erreur lors de la création : 
 
-Pour détruire la VM est en créer une autre :  
+Pour détruire la VM et en créer une autre :  
 A faire avec précaution, surtout sur le cluster de Vm où elles sont toutes accessibles :  [remove VM](https://bobcares.com/blog/proxmox-delete-virtual-machine/)
  
 
