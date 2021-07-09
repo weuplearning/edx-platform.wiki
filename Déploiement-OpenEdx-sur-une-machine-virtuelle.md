@@ -89,7 +89,7 @@ Suivre l'étape 1 de la [procédure de déploiment de microsite ](https://github
 
 ### Cas particulier : Rotonde
 
-Lors de létape 1 de la procédure de déploiement de microsite, renseigner l'ip de la rotonde.  
+Lors de l'étape 1 de la procédure de déploiement de microsite, renseigner l'ip de la rotonde.  
 Sur la rotonde, : /etc/nginx/ , créer un fichier de configuration qui va récupérer l'url du site et renvoyer vers la VM nouvellement créée.
 
 [Création d'un fichier de configuration sur nginx](https://openclassrooms.com/fr/courses/4425101-deployez-une-application-django/4688553-utilisez-le-serveur-http-nginx) partie : mise en application  
@@ -97,7 +97,7 @@ Sur la rotonde, : /etc/nginx/ , créer un fichier de configuration qui va récup
 ### certificat SSL
 Il est nécessaire de créer un certificat SSL sur notre serveur pour pouvoir se connecter en https :  
 
-
+LA procédure décrite dans [méthodes utiles :  Set https on a dev server](https://docs.google.com/document/d/1dLtcTkGiv-ZvDDFj12PY-Fqs3mwSQ2AQAAINk6LDq_A/edit) est normalement suffisante. Sinon, il faut générer de nouvelles clés : [how-to-create-a-self-signed-ssl-certificate](https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-nginx-in-ubuntu-16-04)
 
 
 
