@@ -133,13 +133,14 @@ La procédure décrite dans [méthodes utiles :  Set https on a dev server](http
 
 ## Mise en place du multisite
 
-### Création du dossier edx-themes :    
+### Synchroniser avec le repo git edx-themes de weup  
 
 `cd /edx/app/edxapp  `
 
 `mkdir edx-themes`
 
-### Modification du fichier lms.yml :  
+
+### Synchroniser avec le repo git edx-themes de weup 
 
 `sudo nano /edx/etc/lms.yml  `
 
