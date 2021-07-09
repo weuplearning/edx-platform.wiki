@@ -71,3 +71,6 @@ _L'installation dure environ 1 heure_
 `sudo apt-get purge mysql-server mysql-client`  
 `sudo apt-get install mysql-server mysql-client`  
 `sudo /etc/init.d/mysql restart`
+
+### Erreur tmux
+L'installation dans un tmux peut poser des soucis à l'installation ! Si c'est le cas refaire l'installation sans tmux.
