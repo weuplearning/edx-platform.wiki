@@ -127,7 +127,7 @@ La procédure décrite dans [méthodes utiles :  Set https on a dev server](http
 
 1. Tester la connexion avec l'url renseignée lors du déploiement
 2. Vérification des modules
-3. Création d'un compte superutilisateur, et test de connex
+3. Création d'un compte superutilisateur, et test de connexion à l'espace django admin
 
 => Etape III et IV de [l'installation pas à pas](https://blog.lawrencemcdaniel.com/open-edx-installation/#1)
 
