@@ -76,13 +76,16 @@ _L'installation dure environ 1 heure_
 L'installation dans un tmux peut poser des soucis à l'installation ! Si c'est le cas refaire l'installation sans tmux.
 
 ### Erreur "No space left on device"
-`df -h` dans le terminal pour connaitre l'espace disque
-Si :
+`df -h` dans le terminal pour connaitre l'espace disque  
+
+Si :  
+
 /dev/mapper/ubuntu--vg-ubuntu--lv   49G   23G   24G  100% /
 
 Etendre l'espace disque avec la commande suivante :  
 
 `sudo lvextend -rl +100%FREE /dev/mapper/ubuntu--vg-ubuntu--lv`  
+  
 [détails sur stackoverflow](https://askubuntu.com/questions/1090773/understanding-free-space-volumes-on-ubuntu)
 
 
