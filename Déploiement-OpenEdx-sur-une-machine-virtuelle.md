@@ -38,7 +38,10 @@ Puis Done jusqu'à Profile setup :
 
 Puis : Install OpenSSH server
 
-L'installation d'ubuntu dure environ 30 minutes
+_L'installation d'ubuntu dure environ 30 minutes_
+
+
+***
 
 
 
@@ -48,3 +51,8 @@ L'installation d'ubuntu dure environ 30 minutes
 
 
 
+
+
+
+
+# Installation d'Openedx
