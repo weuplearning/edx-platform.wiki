@@ -93,6 +93,19 @@ Etendre l'espace disque avec la commande suivante :
 
 # Connexion à Openedx
 
+## Connexion en SSH
+
+Si Install OpenSSH server a bien été coché lors de l'installation d'ubuntu, la connexion se fait à partir de tic ou de la rotonde avec ssh ubuntu@172.5.16.138  
+
+Sinon, il faut installer OpenSSH à la main sur le serveur  
+
+Pour se connecter directement avec le nom de la VM (ex ssh koa-prod-8) :  
+
+`nano ~/.ssh/config` et créer le fichier de configuration
+
+
+nano ~/.ssh/config
+
 
 ## Déployer un microsite 
 
