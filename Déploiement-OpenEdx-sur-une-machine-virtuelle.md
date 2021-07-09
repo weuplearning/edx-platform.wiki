@@ -74,3 +74,10 @@ _L'installation dure environ 1 heure_
 
 ### Erreur tmux
 L'installation dans un tmux peut poser des soucis à l'installation ! Si c'est le cas refaire l'installation sans tmux.
+
+
+
+
+***
+
+# Connexion à Openedx
