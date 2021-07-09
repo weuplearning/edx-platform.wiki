@@ -135,6 +135,8 @@ La procédure décrite dans [méthodes utiles :  Set https on a dev server](http
 
 ### Création du dossier edx-themes  
 
+`sudo -H -u edxapp bash ` 
+
 `cd /edx/app/edxapp  `
 
 `mkdir edx-themes`
