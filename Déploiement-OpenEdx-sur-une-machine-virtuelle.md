@@ -51,14 +51,11 @@ Pour détruire la VM est en créer une autre :
 A faire avec précaution, surtout sur le cluster de Vm où elles sont toutes accessibles :  [remove VM](https://bobcares.com/blog/proxmox-delete-virtual-machine/)
  
 
-
-***
-
-# Connexion en SSH à la machine virtuelle
-
-
-
-
 ***
 
 # Installation d'Openedx
+
+Une fois connecté à la VM en SSH, suivre les différentes étapes sur ce lien : [documentation officielle](https://openedx.atlassian.net/wiki/spaces/OpenOPS/pages/1969455764/Koa+Native+Open+edX+platform+Ubuntu+20.04+64+bit+Installation)  
+
+Pour l'étape 1, la variable à déclarr est : open-release/koa.3  
+Pour l'étape 2, dans le cas de la création d'un serveur jumeau type app1/app2, 
