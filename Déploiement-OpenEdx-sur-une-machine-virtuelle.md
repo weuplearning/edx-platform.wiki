@@ -75,7 +75,8 @@ Pour l'étape 2, dans le cas de la création d'un serveur jumeau type app1/app2,
 
 Autre lien vers une installation pas à pas : [blog.lawrencemcdaniel](https://blog.lawrencemcdaniel.com/open-edx-installation/#1)  
 
-_L'installation dure environ 1 heure_
+_L'installation dure environ 1 heure_ : elle s'achève avec ce type de message **Installation finished at 2021-07-09 12:43:15** 
+
 
 ## Erreurs possibles à l'installation 
 
