@@ -62,6 +62,12 @@ Pour l'étape 2, dans le cas de la création d'un serveur jumeau type app1/app2,
 
 Autre lien vers une installation pas à pas : [blog.lawrencemcdaniel](https://blog.lawrencemcdaniel.com/open-edx-installation/#1)  
 
-**L'installation dure environ 1 heure  **
+_L'installation dure environ 1 heure_
 
+## Erreurs possibles à l'installation 
 
+### Erreur mysql : [lien](https://stackoverflow.com/questions/19658891/error-2002-hy000-cant-connect-to-local-mysql-server-through-socket-var-run)
+
+`sudo apt-get purge mysql-server mysql-client`
+`sudo apt-get install mysql-server mysql-client`
+`sudo /etc/init.d/mysql restart`
