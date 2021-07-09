@@ -38,7 +38,7 @@ Puis Done jusqu'à Profile setup :
 
 Puis : Install OpenSSH server
 
-L'installation est terminée lors de l'affichage de _Install complete !_  : Elle dure environ 10 minutes
+L'installation est terminée lors de l'affichage de _Install complete !_ et lorsque les update sont terminées : Elle dure environ 10 minutes
 Ne pas tenir de runnig 'curtin hook' si le spinner tourne indéfiniment : [curtin hook bug](https://bugs.launchpad.net/subiquity/+bug/1912957)  
 
 Puis **Reboot now** 
