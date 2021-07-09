@@ -43,16 +43,4 @@ _L'installation d'ubuntu dure environ 30 minutes_
 
 ***
 
-
-
-
-
-
-
-
-
-
-
-
-
 # Installation d'Openedx
