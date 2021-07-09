@@ -41,6 +41,14 @@ Puis : Install OpenSSH server
 _L'installation d'ubuntu dure environ 30 minutes_
 
 
+
+***
+
+# Connexion en SSH à la machine virtuelle
+
+
+
+
 ***
 
 # Installation d'Openedx
