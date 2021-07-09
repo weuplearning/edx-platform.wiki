@@ -123,13 +123,18 @@ Il est nécessaire de créer un certificat SSL sur notre serveur pour pouvoir se
 
 La procédure décrite dans [méthodes utiles :  Set https on a dev server](https://docs.google.com/document/d/1dLtcTkGiv-ZvDDFj12PY-Fqs3mwSQ2AQAAINk6LDq_A/edit) est normalement suffisante. Sinon, il faut générer de nouvelles clés : [how-to-create-a-self-signed-ssl-certificate](https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-nginx-in-ubuntu-16-04)
 
-## Configuration de la plateforme
+# Configuration de la plateforme
 
 1. Tester la connexion avec l'url renseignée lors du déploiement
 2. Vérification des modules
 3. Création d'un compte superutilisateur, et test de connexion à l'espace django admin
 
 => Etape III et IV de [l'installation pas à pas](https://blog.lawrencemcdaniel.com/open-edx-installation/#1)
+
+## Mise en place du multisite
+
+Création du dossier edx-themes
+
 
 
 
