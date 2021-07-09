@@ -57,5 +57,5 @@ A faire avec précaution, surtout sur le cluster de Vm où elles sont toutes acc
 
 Une fois connecté à la VM en SSH, suivre les différentes étapes sur ce lien : [documentation officielle](https://openedx.atlassian.net/wiki/spaces/OpenOPS/pages/1969455764/Koa+Native+Open+edX+platform+Ubuntu+20.04+64+bit+Installation)  
 
-Pour l'étape 1, la variable à déclarr est : open-release/koa.3  
-Pour l'étape 2, dans le cas de la création d'un serveur jumeau type app1/app2, 
+Pour l'étape 1, la variable à déclarer est : open-release/koa.3  
+Pour l'étape 2, dans le cas de la création d'un serveur jumeau type app1/app2, on gardera l'url du serveur déjà existant (exemple : weup.in /studio.weup.in dans le cas de koa-prod). Sinon entrer un nouveau nom de domaine qui devra être fonctionnel au moment de l'installation. 
