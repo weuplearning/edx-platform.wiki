@@ -59,3 +59,5 @@ Une fois connecté à la VM en SSH, suivre les différentes étapes sur ce lien 
 
 Pour l'étape 1, la variable à déclarer est : open-release/koa.3  
 Pour l'étape 2, dans le cas de la création d'un serveur jumeau type app1/app2, on gardera l'url du serveur déjà existant (exemple : weup.in /studio.weup.in dans le cas de koa-prod). Sinon entrer un nouveau nom de domaine qui devra être fonctionnel au moment de l'installation. 
+
+Autre lien vers une installtion pas à pas : [blog.lawrencemcdaniel](https://blog.lawrencemcdaniel.com/open-edx-installation/#1)
