@@ -1,4 +1,6 @@
-# Création d'une machine virtuelle sur ProxMox
+# Installation d'une machine virtuelle sur ProxMox
+
+## Configuration de la VM
 * Géneral : **Name** : nom de la VM
 * OS : **ISO image** : ubuntu-20.04.2-live-server-amd64.iso
 * System : -
@@ -6,3 +8,43 @@
 * CPU : -
 * Memory : **Memory (MiB)** : 10240
 * Network : **Bridge** : vmbr2 + **DECOCHER LE FIREWALL** (pour l'instant)
+
+* ## Lancement de la VM
+* Clic droit sur la VM dans Proxmox : start
+* Selectionner la console de la VM : 
+
+### Installation Ubuntu
+La navigation se fait au clavier, touche espace pour selectionner les menus déroulants
+
+* Select language : English
+* Keyboard configuration : French + identify keyboard
+* Network connections : ens18 eth => Edit IPv4 
+* IPv4 method : manual
+
+#### Edit ens18 IPv4 configuration
+Exemple pour la création de Koa-prod-8 sur le serveur ns3189238 : 
+
+* Subnet : 172.16.0.0/12
+* Adress : 172.16.5.138 (5 : numéro de serveur Proxmox et 138 : numéro de la VM)
+* Gateway : 172.16.5.1
+* Name servers :  213.186.33.99
+
+Puis Done jusqu'à Profile setup : 
+
+* your name : Ubuntu
+* your server's name : koa-prod-8
+* pick a username : ubuntu
+* choose a password : koaprod8
+
+Puis : Install OpenSSH server
+
+L'installation d'ubuntu dure environ 30 minutes
+
+
+
+
+
+
+
+
+
