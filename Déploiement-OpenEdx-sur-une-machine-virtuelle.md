@@ -38,8 +38,8 @@ Puis Done jusqu'à Profile setup :
 
 Puis : Install OpenSSH server
 
-_L'installation d'ubuntu dure environ 30 minutes_
-
+L'installation est terminée lors de l'affichage de _Install complete !_  
+Ne pas tenir de runnig 'curtin hook' : [curtin hook bug](https://bugs.launchpad.net/subiquity/+bug/1912957)
 
 
 ***
