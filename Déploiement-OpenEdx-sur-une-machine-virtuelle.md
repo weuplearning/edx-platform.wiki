@@ -133,10 +133,29 @@ La procédure décrite dans [méthodes utiles :  Set https on a dev server](http
 
 ## Mise en place du multisite
 
-Création du dossier edx-themes
+### Création du dossier edx-themes :    
 
+`cd /edx/app/edxapp  `
 
+`mkdir edx-themes`
 
+### Modification du fichier lms.yml :  
+
+`sudo nano /edx/etc/lms.yml  `
+
+`DEFAULT_SITE_THEME: 'default'  `
+
+`ENABLE_COMPREHENSIVE_THEMING: true  `
+
+`COMPREHENSIVE_THEME_DIRS:  `
+`- '/edx/app/edxapp/edx-themes'`  
+
+Plus de détail sur le : [blog.lawrencemcdaniel](https://blog.lawrencemcdaniel.com/open-edx-custom-theming-tutorial/)  
+
+### Synchroniser avec le repo git edx-themes de weup
+
+Suivre à partir de l'étape 2 du déploiement de microsite : [wiki déploiement](https://github.com/weuplearning/edx-platform/wiki/D%C3%A9ployer-et-personnaliser-un-nouveau-microsite)
+  
 
 
 
