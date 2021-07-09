@@ -39,7 +39,15 @@ Puis Done jusqu'à Profile setup :
 Puis : Install OpenSSH server
 
 L'installation est terminée lors de l'affichage de _Install complete !_  
-Ne pas tenir de runnig 'curtin hook' si le spinner tourne indéfiniment : [curtin hook bug](https://bugs.launchpad.net/subiquity/+bug/1912957)
+Ne pas tenir de runnig 'curtin hook' si le spinner tourne indéfiniment : [curtin hook bug](https://bugs.launchpad.net/subiquity/+bug/1912957)  
+
+Puis **Reboot now** 
+
+
+
+Pour détruire la VM est en ccréer une autre :  
+A faire avec précaution, surtout sur le cluster de Vm où elles sont toutes accessibles :  [remove VM](https://bobcares.com/blog/proxmox-delete-virtual-machine/)
+ 
 
 
 ***
