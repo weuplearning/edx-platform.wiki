@@ -68,6 +68,6 @@ _L'installation dure environ 1 heure_
 
 ### Erreur mysql : [lien](https://stackoverflow.com/questions/19658891/error-2002-hy000-cant-connect-to-local-mysql-server-through-socket-var-run)
 
-`sudo apt-get purge mysql-server mysql-client`
-`sudo apt-get install mysql-server mysql-client`
+`sudo apt-get purge mysql-server mysql-client`  
+`sudo apt-get install mysql-server mysql-client`  
 `sudo /etc/init.d/mysql restart`
