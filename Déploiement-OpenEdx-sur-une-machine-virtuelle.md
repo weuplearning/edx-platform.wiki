@@ -27,7 +27,11 @@ Exemple pour la création de Koa-prod-8 sur le serveur ns3189238 :
 * Subnet : 172.16.0.0/12
 * Adress : 172.16.5.138 (5 : numéro de serveur Proxmox et 138 : numéro de la VM)
 * Gateway : 172.16.5.1
-* Name servers :  213.186.33.99
+* Name servers :  213.186.33.99  
+
+On peut s'inspirer de la configuration d'une VM déja créee :  
+
+`sudo nano /etc/netplan/00-installer-config.yaml`
 
 Puis Done jusqu'à Profile setup : 
 
