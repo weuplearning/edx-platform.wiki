@@ -3,8 +3,8 @@
 ## Configuration de la VM
 * Géneral : **Name** : nom de la VM
 * OS : **ISO image** : ubuntu-20.04.2-live-server-amd64.iso
-* System : -
-* Hard Disk : **Disk size (GiB)** : 50
+* System : **Graphic card** : standard VGA
+* Hard Disk : **Disk size (GiB)** : 50 (100 pour un environnement de prod)
 * CPU : -
 * Memory : **Memory (MiB)** : 10240
 * Network : **Bridge** : vmbr2 + **DECOCHER LE FIREWALL** (pour l'instant)
