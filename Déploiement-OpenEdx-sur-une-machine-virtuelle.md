@@ -165,8 +165,46 @@ Suivre à partir de l'étape 2 du déploiement de microsite : [wiki déploiement
 
 _Le processus est parfois un peu long à se mettre en place, il faut recharger la page si besoin _ 
 
-a
+
+### Synchronisation avec edx-plateform
+
+### Synchroniser avec le repo git edx-plateform de weup  
+
+Contrairement à fius, le repo git de edx-plateform est forké, ce qui explique pour quoi on utilise git push upstream au lieu de git push origin. Lancer la commande suivante :
+
+`sudo git remote add upstream https://github.com/weuplearning/edx-platform.git -f`  
+
+Plus d'infos sur [docs.github.com](https://docs.github.com/en/github/collaborating-with-pull-requests/working-with-forks/configuring-a-remote-for-a-fork) et [atlassian.com](https://www.atlassian.com/fr/git/tutorials/syncing)
   
+### Lancement du script de déploiement  
+
+`source /edx/app/edxapp/edxapp_env` 
+`cd /edx/app/edxapp/edx-platform` 
+`sudo chown -R edxapp:ubuntu /edx/app/edxapp/edx-platform` 
+`sudo chown -R edxapp:ubuntu /edx/app/edxapp/edx-themes` 
+`sudo -E -H -u edxapp env "PATH=$PATH" git stash -u`  
+`sudo -E -H -u edxapp env "PATH=$PATH" git checkout weup_master`  
+`sudo -E -H -u edxapp env "PATH=$PATH" git pull upstream weup_master`  
+`sudo -E -H -u edxapp env "PATH=$PATH" /edx/app/edxapp/venvs/edxapp/bin/paver i18n_fastgenerate`  
+`sudo -E -H -u edxapp env "PATH=$PATH" /edx/app/edxapp/venvs/edxapp/bin/python manage.py lms compilejsi18n`  
+`sudo -E -H -u edxapp env "PATH=$PATH" /edx/app/edxapp/venvs/edxapp/bin/python manage.py cms compilejsi18n`  
+`sudo -E -H -u edxapp env "PATH=$PATH" /edx/app/edxapp/venvs/edxapp/bin/paver update_assets lms --settings=production`  
+`sudo -E -H -u edxapp env "PATH=$PATH" /edx/app/edxapp/venvs/edxapp/bin/paver update_assets cms --settings=production`  
+`sudo /edx/bin/supervisorctl restart lms: cms: edxapp_worker:`  
+
+### Problèmes possibles
+
+**ModuleNotFoundError** : installer le module avec pip install (procédure documentée dans méthodes utiles)  
+
+Après la première mise à jour d'edx-plateform, la BDD ne sera pas probablement plus à jour des modèles Django. Si un messager d'erreur de ce type apparait dans les logs :  
+
+**django.db.utils.OperationalError: (1054, "Unknown column 'auth_userprofile.custom_field' in 'field list'")**  
+
+Il faudra faire une migration : [weup/migrations](https://github.com/weuplearning/edx-platform/wiki/Migrations)
+
+
+
+
 
 
 
