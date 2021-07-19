@@ -161,7 +161,11 @@ Plus de détail sur le : [blog.lawrencemcdaniel](https://blog.lawrencemcdaniel.c
 
 ### Synchroniser avec le repo git edx-themes de weup
 
-Suivre à partir de l'étape 2 du déploiement de microsite : [wiki déploiement](https://github.com/weuplearning/edx-platform/wiki/D%C3%A9ployer-et-personnaliser-un-nouveau-microsite)
+Suivre à partir de l'étape 2 du déploiement de microsite : [wiki déploiement](https://github.com/weuplearning/edx-platform/wiki/D%C3%A9ployer-et-personnaliser-un-nouveau-microsite)  
+
+_Le processus est parfois un peu long à se mettre en place, il faut recharger la page si besoin _ 
+
+a
   
 
 
