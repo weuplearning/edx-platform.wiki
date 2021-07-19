@@ -53,7 +53,7 @@ _Il est possible de compiler uniquement les statics du microsite en question via
 `sudo /edx/bin/supervisorctl restart lms:`
 
 version courte : \
-`$ sudo -H -u edxapp bash`\
+`sudo -H -u edxapp bash`\
 `cd ~/edx-platform && source /edx/app/edxapp/edxapp_env && paver update_assets lms --settings=production --themes=<microsite_name> && exit && sudo /edx/bin/supervisorctl restart lms:`
 
 * L'ajout de nouvelles images se fait dans le dossier suivant:
