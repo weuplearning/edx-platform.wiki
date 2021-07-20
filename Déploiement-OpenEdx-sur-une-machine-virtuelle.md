@@ -129,8 +129,8 @@ La procédure décrite dans [méthodes utiles :  Set https on a dev server](http
 
 Pour le SSL du studio, il faudra probablement s'inspirer de ce qui a été fait sur koa-prod :  
 
-`        listen 18010 ssl;`
-        `include snippets/snakeoil.conf;`
+`        listen 18010 ssl;`   
+        `include snippets/snakeoil.conf;`   
 
         `server_name studio.weup.in;`
 
