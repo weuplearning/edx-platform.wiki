@@ -125,7 +125,15 @@ Sur la rotonde, : /etc/nginx/ , créer un fichier de configuration qui va récup
 ### certificat SSL
 Il est nécessaire de créer un certificat SSL sur notre serveur pour pouvoir se connecter en https :  
 
-La procédure décrite dans [méthodes utiles :  Set https on a dev server](https://docs.google.com/document/d/1dLtcTkGiv-ZvDDFj12PY-Fqs3mwSQ2AQAAINk6LDq_A/edit) est normalement suffisante. Sinon, il faut générer de nouvelles clés : [how-to-create-a-self-signed-ssl-certificate](https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-nginx-in-ubuntu-16-04)
+La procédure décrite dans [méthodes utiles :  Set https on a dev server](https://docs.google.com/document/d/1dLtcTkGiv-ZvDDFj12PY-Fqs3mwSQ2AQAAINk6LDq_A/edit) est normalement suffisante. Sinon, il faut générer de nouvelles clés : [how-to-create-a-self-signed-ssl-certificate](https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-nginx-in-ubuntu-16-04)  
+
+Pour le SSL du studio, il faudra probablement s'inspirer de ce qui a été fait sur koa-prod :  
+
+`        listen 18010 ssl;`
+        `include snippets/snakeoil.conf;`
+
+        `server_name studio.weup.in;`
+
 
 # Configuration de la plateforme
 
@@ -170,7 +178,7 @@ _Le processus est parfois un peu long à se mettre en place, il faut recharger l
 
 ### Synchroniser avec le repo git edx-plateform de weup  
 
-Contrairement à fius, le repo git de edx-plateform est forké, ce qui explique pour quoi on utilise git push upstream au lieu de git push origin. Lancer la commande suivante :
+Contrairement à ficus, le repo git de edx-plateform est forké, ce qui explique pour quoi on utilise git push upstream au lieu de git push origin. Lancer la commande suivante :
 
 `sudo git remote add upstream https://github.com/weuplearning/edx-platform.git -f`  
 
@@ -178,10 +186,10 @@ Plus d'infos sur [docs.github.com](https://docs.github.com/en/github/collaborati
   
 ### Lancement du script de déploiement  
 
-`source /edx/app/edxapp/edxapp_env` 
-`cd /edx/app/edxapp/edx-platform` 
-`sudo chown -R edxapp:ubuntu /edx/app/edxapp/edx-platform` 
-`sudo chown -R edxapp:ubuntu /edx/app/edxapp/edx-themes` 
+`source /edx/app/edxapp/edxapp_env`  
+`cd /edx/app/edxapp/edx-platform`  
+`sudo chown -R edxapp:ubuntu /edx/app/edxapp/edx-platform`  
+`sudo chown -R edxapp:ubuntu /edx/app/edxapp/edx-themes`  
 `sudo -E -H -u edxapp env "PATH=$PATH" git stash -u`  
 `sudo -E -H -u edxapp env "PATH=$PATH" git checkout weup_master`  
 `sudo -E -H -u edxapp env "PATH=$PATH" git pull upstream weup_master`  
