@@ -174,7 +174,7 @@ Suivre à partir de l'étape 2 du déploiement de microsite : [wiki déploiement
 _Le processus est parfois un peu long à se mettre en place, il faut recharger la page si besoin _ 
 
 
-### Synchronisation avec edx-plateform
+## Synchronisation avec edx-plateform
 
 ### Synchroniser avec le repo git edx-plateform de weup  
 
