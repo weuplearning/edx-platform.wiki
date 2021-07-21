@@ -178,8 +178,9 @@ _Le processus est parfois un peu long à se mettre en place, il faut recharger l
 
 ### Synchroniser avec le repo git edx-plateform de weup  
 
-Contrairement à ficus, le repo git de edx-plateform est forké, ce qui explique pour quoi on utilise git push upstream au lieu de git push origin. Lancer la commande suivante :
+Contrairement à ficus, le repo git de edx-plateform est forké, ce qui explique pour quoi on utilise git push upstream au lieu de git push origin. Lancer la commande suivante :   
 
+`cd /edx/app/edxapp/edx-platform/`
 `sudo git remote add upstream https://github.com/weuplearning/edx-platform.git -f`  
 
 Plus d'infos sur [docs.github.com](https://docs.github.com/en/github/collaborating-with-pull-requests/working-with-forks/configuring-a-remote-for-a-fork) et [atlassian.com](https://www.atlassian.com/fr/git/tutorials/syncing)
