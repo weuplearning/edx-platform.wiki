@@ -27,5 +27,10 @@ Puis étape V
 
 Pour tester le fonctionnement : connexion à django admin du serveur 2 avec les identifiants de serveur 1. 
 
+## Réplication de base de BDD mysql master /master
+
+# MongoDB
+ 
+## Connexion de serveur 2 sur la base de donnée mmongo de serveur 1 
 
 
