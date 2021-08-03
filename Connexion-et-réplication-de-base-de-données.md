@@ -28,10 +28,23 @@ Puis étape V
 
 Pour tester le fonctionnement : connexion à django admin du serveur 2 avec les identifiants de serveur 1. 
 
-## Réplication de base de BDD mysql master /master
+## Réplication de base de BDD mysql master / master
 
 # MongoDB
  
-## Connexion de serveur 2 sur la base de donnée mmongo de serveur 1 
+## Connexion de serveur 2 sur la base de donnée mongo de serveur 1  
+
+Toujours sur le blog de [lwarence mcdaniels](https://blog.lawrencemcdaniel.com/scaling-mongodb-for-open-edx/):   
+
+L'étape II.4 se fait sur le serveur 1
+Puis pour se connecter à la base MongoDB de koa-pprod1 depuis koa-pprod2 :  
+
+`mongo --port 27017 --host 172.16.4.129 -u admin -p 0CCoOQYv06KkVJtY1OQxhIbirmNHLeUSkJT --authenticationDatabase admin`  
+
+Ne pas faire II.5  
+
+Pour la partie III, si serveur 2 n'est pas un clone de serveur 1 il faudra mettre à jour 'host' et 'password', IDEM pour la vairable MONGOHQ_URL.  
+
+## Réplication de BDD mongo primary / secondary 
 
 
