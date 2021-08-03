@@ -36,8 +36,9 @@ Pour tester le fonctionnement : connexion à django admin du serveur 2 avec les 
 
 Toujours sur le blog de [lwarence mcdaniels](https://blog.lawrencemcdaniel.com/scaling-mongodb-for-open-edx/):   
 
-L'étape II.4 se fait sur le serveur 1
-Puis pour se connecter à la base MongoDB de koa-pprod1 depuis koa-pprod2 :  
+L'étape II.4 se fait sur le serveur 1   
+
+Exemple: pour se connecter à la base MongoDB de koa-pprod1 depuis koa-pprod2 :  
 
 `mongo --port 27017 --host 172.16.4.129 -u admin -p 0CCoOQYv06KkVJtY1OQxhIbirmNHLeUSkJT --authenticationDatabase admin`  
 
