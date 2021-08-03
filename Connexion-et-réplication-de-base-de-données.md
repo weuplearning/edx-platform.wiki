@@ -40,7 +40,9 @@ L'étape II.4 se fait sur le serveur 1
 
 Exemple: pour se connecter à la base MongoDB de koa-pprod1 depuis koa-pprod2 :  
 
-`mongo --port 27017 --host 172.16.4.129 -u admin -p 0CCoOQYv06KkVJtY1OQxhIbirmNHLeUSkJT --authenticationDatabase admin`  
+`mongo --port 27017 --host 172.16.4.129 -u admin -p 0CCoOQYv06KkVJtY1OQxhIbirmNHLeUSkJT --authenticationDatabase admin`   
+
+my-password.yml se trouve à la racine : `cd ~`   
 
 Ne pas faire II.5  
 
