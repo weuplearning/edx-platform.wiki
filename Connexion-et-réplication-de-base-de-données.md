@@ -11,7 +11,8 @@ Si pas de mot de passe root, faire : `sudo mysql`
 
 Ne pas faire l'étape II.5 !  
 
-L'étape III se fait sur le serveur 2. Il faut bien penser à modifier les valeurs de 'HOST' et de 'PASSWORD'.  
+L'étape III se fait sur le serveur 2. Il faut bien penser à modifier les valeurs de 'HOST' et de 'PASSWORD' si la VM de serveur 2 n'est pas un clone serveur 1.  
+  
 Pour la modification des privilèges des user edxapp001 et xqueu001 :  
 
 `show grants for 'edxapp001'@'%';`  
