@@ -21,6 +21,7 @@ accorder les privilèges de connexion à un user :
 
 `GRANT ALL PRIVILEGES ON * . * TO 'edxapp001'@'%';`  
 `GRANT ALL PRIVILEGES ON * . * TO 'xqueue001'@'%';`  
+`GRANT ALL PRIVILEGES ON * . * TO 'edxapp_cmsh001'@'%';`   
 `exit`  
 `sudo service mysql restart`  
 
