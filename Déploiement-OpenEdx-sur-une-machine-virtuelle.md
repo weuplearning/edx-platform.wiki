@@ -209,7 +209,13 @@ Après la première mise à jour d'edx-plateform, la BDD ne sera pas probablemen
 
 **django.db.utils.OperationalError: (1054, "Unknown column 'auth_userprofile.custom_field' in 'field list'")**  
 
-Il faudra faire une migration : [weup/migrations](https://github.com/weuplearning/edx-platform/wiki/Migrations)
+Il faudra faire une migration : [weup/migrations](https://github.com/weuplearning/edx-platform/wiki/Migrations)  
+
+## Activation de la complétion  
+
+Aller sur <plateforme_url>/admin/waffle/switch/ => add switch => completion.enable_completion_tracking  
+
+Plus d'infos sur ce [lien](https://www.appsembler.com/blog/open-edx-hawthorn/)
 
 
 
