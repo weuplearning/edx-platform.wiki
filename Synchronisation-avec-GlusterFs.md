@@ -8,7 +8,7 @@ Création d'un dossier edx-themes sur une brique d'un serveur de stockage Gluste
 
 Sur le serveur physique : Create CT puis :  
 
-* ** General** : remplir HostName, Password, confirm password
+* General : remplir HostName, Password, confirm password
 * Template : chosir le template
 * Root Disk : Disk Size 50
 * CPU : 1
@@ -20,11 +20,11 @@ Sur le serveur physique : Create CT puis :
 
 On ne peut pas se connecter en SSH de manière standard sur un LXC, car l'accés via password est interdit pour l'utilisateur root (pour prévenir les attaques bruteforce). sur ProxMox sur dans la console du container :  
 
-nano /etc/ssh/sshd_config  
+`nano /etc/ssh/sshd_config ` 
 
-modifier PermitRootLogin prohibit-password => PermitRootLogin yes  
+modifier `PermitRootLogin prohibit-password` => `PermitRootLogin yes`  
 
-service ssh restart
+`service ssh restart`
 
 
 
