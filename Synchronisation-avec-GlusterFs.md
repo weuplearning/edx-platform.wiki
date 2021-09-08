@@ -2,7 +2,7 @@
 
 **Contexte** :  
 
-Création d'un dossier edx-themes sur une brique d'un serveur de stockage GlusterFs (serveur3). Les dossiers edx-themes présents sur serveur1 et serveur2 seront synchronisé sur celui de serveur3.  
+Création d'un dossier edx-themes sur une brique d'un serveur de stockage GlusterFs (gluster2). Les dossiers edx-themes présents sur gluster1 et gluster2 seront synchronisé sur celui de serveur3. Les modifciations devront se faire exclusivement sur gluster 1 !
 
 ## Création d'un container sur Proxmox  
 
@@ -25,6 +25,51 @@ On ne peut pas se connecter en SSH de manière standard sur un LXC, car l'accés
 modifier `PermitRootLogin prohibit-password` => `PermitRootLogin yes`  
 
 `service ssh restart`
+
+
+## Création du pool de stockage redondant 
+
+A partir de ce [lien](https://www.digitalocean.com/community/tutorials/how-to-create-a-redundant-storage-pool-using-glusterfs-on-ubuntu-20-04-fr), suivre les différentes étapes (gluster0 correspond à koa-prod, gluster1 à koa-prod2 et gluster2 à un lxc crée pour devenir le gluster-client)
+
+Pour le lxc, mettre à jour :  
+`apt-get update -y`  
+`apt-get upgrade -y`  
+`reboot`  
+
+**Etape 1**  
+**Etape 2** : installer les packages demandés sur le lxc  
+**Etape 3**   
+**Etape 4**  
+
+ Pour la synchronisation du dossier edx-themes :  
+`sudo gluster volume create edx-themes replica 2 gluster0:/edx/app/edxapp/edx-themes gluster1:/edx/app/edxapp/edx-themes force`  
+
+Etape 5 :  
+
+`mkdir -p /gluster-storage/edx-themes`  
+`sudo mount -t glusterfs gluster0:/volume1 /gluster-storage/edx-themes`    
+
+Le lxc n'est pas configurer de base pour faire fonctionner gluster-client :    
+
+`nano /var/log/glusterfs/gluster-storage-edx-themes.log`  
+`0-glusterfs-fuse: cannot open /dev/fuse (No such file or directory)`  
+
+Plus de étails sur ce [lien](https://www.octopuce.fr/glusterfs-systeme-de-fichier-reseau-synchronise-redondant/)  
+ 
+Il y a des probleme de droit sur les container proxmox pour créer le fichier /dev/fuse :  
+ 
+Faire un backup du lxc   
+Stop le lxc  
+Restore en cochant priviligied  
+puis :  
+ 
+`mknod /dev/fuse c 10 229`
+
+Puis reproduire les étapes et restaurer le lxc en recochant unpriviligied
+
+Etape 6  
+Etape 7  
+
 
 
 
