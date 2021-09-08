@@ -49,7 +49,7 @@ Etape 5 :
 `mkdir -p /gluster-storage/edx-themes`  
 `sudo mount -t glusterfs gluster0:/volume1 /gluster-storage/edx-themes`    
 
-Le lxc n'est pas configurer de base pour faire fonctionner gluster-client :    
+Le lxc n'est pas configuré de base pour faire fonctionner gluster-client :    
 
 `nano /var/log/glusterfs/gluster-storage-edx-themes.log`  
 `0-glusterfs-fuse: cannot open /dev/fuse (No such file or directory)`  
