@@ -8,7 +8,7 @@ Création d'un dossier edx-themes sur une brique d'un serveur de stockage Gluste
 
 Sur le serveur physique : Create CT puis :  
 
-* General : remplir HostName, Password, confirm password
+* General : remplir HostName, Password, confirm password + **uncheck unpriviliegd container**
 * Template : chosir le template
 * Root Disk : Disk Size 100
 * CPU : 1
