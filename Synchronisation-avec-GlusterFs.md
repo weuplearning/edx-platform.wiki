@@ -10,7 +10,7 @@ Sur le serveur physique : Create CT puis :
 
 * General : remplir HostName, Password, confirm password
 * Template : chosir le template
-* Root Disk : Disk Size 50
+* Root Disk : Disk Size 100
 * CPU : 1
 * Memory : 4096 /4096
 * Network : Bridge : vmbr2 (regarder le network du serveur physique), IPv4 : 172.16.5.131/12 (131 est le numéro de la vm, 5 numéro du serveur), Gateway : 172.16.5.1  
