@@ -38,6 +38,11 @@ Pour le lxc, mettre à jour :
 
 **Etape 1**  
 **Etape 2** : installer les packages demandés sur le lxc  
++ warning sur le apt-get update sur les serveurs openedx :  
+`W: GPG error: https://packages.elastic.co/elasticsearch/1.5/debian stable Release: The following signatures were invalid: 46095ACC8548582C1A2699A9D27D666CD88E42B4`  
+
+C'est juste un warning, on peut l'ignorer car la version d'elasticsearch d'openedx n'est plus supportée . issue sur le slack (parties général et devops le 13/09/2021) et sur le forum openedx [forum openedx](https://discuss.openedx.org/t/error-with-apt-get-update-elasticsearch-signature-is-not-valid/5765)  
+
 **Etape 3**   
 **Etape 4**  
 
