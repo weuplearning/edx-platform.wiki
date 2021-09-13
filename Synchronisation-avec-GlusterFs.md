@@ -75,6 +75,16 @@ Puis reproduire les étapes et restaurer le lxc en recochant unpriviligied
 Etape 6  
 Etape 7  
 
+## Mise à jour des droits  
+
+Risque d'erreur bateau à la fin de l'installation :  
+
+`PermissionError: [Errno 13] Permission denied: Path('/edx/app/edxapp/edx-themes/.glusterfs')  `
+
+Sur les 2 serveurs faire :  
+
+`sudo chmod 775 /edx/app/edxapp/edx-themes/.glusterfs`
+
 
 
 
