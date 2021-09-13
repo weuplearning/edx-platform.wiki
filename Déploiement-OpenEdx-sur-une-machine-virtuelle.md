@@ -217,6 +217,10 @@ Aller sur <plateforme_url>/admin/waffle/switch/ => add switch => completion.enab
 
 Plus d'infos sur ce [lien](https://www.appsembler.com/blog/open-edx-hawthorn/)
 
+### Activation du forum  
+
+Le soucis est sensé être corrigé sur la dernière version de koa, mais si le forum n'est pas actif de base, suivre les informations sur ce [lien](https://discuss.openedx.org/t/discussion-forum-not-working/1713/11)  
+
 
 
 
