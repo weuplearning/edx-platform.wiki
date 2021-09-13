@@ -211,11 +211,12 @@ Après la première mise à jour d'edx-plateform, la BDD ne sera pas probablemen
 
 Il faudra faire une migration : [weup/migrations](https://github.com/weuplearning/edx-platform/wiki/Migrations)  
 
-## Activation de la complétion  
+### Activation de la complétion  
 
 Aller sur <plateforme_url>/admin/waffle/switch/ => add switch => completion.enable_completion_tracking  
 
 Plus d'infos sur ce [lien](https://www.appsembler.com/blog/open-edx-hawthorn/)
+
 
 
 
