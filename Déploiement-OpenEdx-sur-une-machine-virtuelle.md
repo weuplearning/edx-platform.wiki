@@ -221,7 +221,20 @@ Plus d'infos sur ce [lien](https://www.appsembler.com/blog/open-edx-hawthorn/)
 
 Le soucis est sensé être corrigé sur la dernière version de koa, mais si le forum n'est pas actif de base, suivre les informations sur ce [lien](https://discuss.openedx.org/t/discussion-forum-not-working/1713/11)  
 
+### Activation des scorm 
 
+`sudo -H -u edxapp bash    `
+`source /edx/app/edxapp/edxapp_env   `
+`cd ~/edx-platform    `
+`pip install openedx-scorm-xblock==11.2.1`    
+
+Puis dans /edx/etc/lms.yml and /edx/etc/studio.yml, remplacer   
+
+`X_FRAME_OPTIONS: DENY ` 
+
+par :  
+
+`X_FRAME_OPTIONS: SAMEORIGIN`
 
 
 
