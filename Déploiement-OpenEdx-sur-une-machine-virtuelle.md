@@ -118,7 +118,11 @@ Suivre l'étape 1 de la [procédure de déploiment de microsite ](https://github
 ### Cas particulier : Rotonde
 
 Lors de l'étape 1 de la procédure de déploiement de microsite, renseigner l'ip de la rotonde.  
-Sur la rotonde, : /etc/nginx/ , créer un fichier de configuration qui va récupérer l'url du site et renvoyer vers la VM nouvellement créée.
+Sur la rotonde, : /etc/nginx/ , créer un fichier de configuration qui va récupérer l'url du site et renvoyer vers la VM nouvellement créée.  
+
+pour pprod :   koa-pprod-1  
+
+pour prod : default_weup  
 
 [Création d'un fichier de configuration sur nginx](https://openclassrooms.com/fr/courses/4425101-deployez-une-application-django/4688553-utilisez-le-serveur-http-nginx) partie : mise en application  
 
