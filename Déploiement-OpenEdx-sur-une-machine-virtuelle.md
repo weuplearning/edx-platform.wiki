@@ -223,10 +223,10 @@ Le soucis est sensé être corrigé sur la dernière version de koa, mais si le 
 
 ### Activation des scorm 
 
-`sudo -H -u edxapp bash    `
-`source /edx/app/edxapp/edxapp_env   `
-`cd ~/edx-platform    `
-`pip install openedx-scorm-xblock==11.2.1`    
+`sudo -H -u edxapp bash`    
+`source /edx/app/edxapp/edxapp_env`   
+`cd ~/edx-platform`    
+`pip install openedx-scorm-xblock==11.2.1`       
 
 Puis dans /edx/etc/lms.yml and /edx/etc/studio.yml, remplacer   
 
