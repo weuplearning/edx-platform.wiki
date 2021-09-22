@@ -9,7 +9,11 @@ Une procédure similaire est détaillée sur le blog de [lawrence mcdaniels](htt
 L'étape II.4 se fait sur le serveur 1.  
 Si pas de mot de passe root, faire : `sudo mysql`  
 
-Ne pas faire l'étape II.5 !  
+Ne pas faire l'étape II.5 !   
+
+exemple de connexion pour koa-pprod-2 sur koa-pprod-1 :   
+
+`mysql -h 172.16.4.129 -u edxapp001 -po4vt3zqOl8jsB2WduXKrU2FzsAI2rfJtBHS`  
 
 L'étape III se fait sur le serveur 2. Il faut bien penser à modifier les valeurs de 'HOST' et de 'PASSWORD' si la VM de serveur 2 n'est pas un clone serveur 1.  
   
