@@ -18,7 +18,20 @@ Par exemple, pour créer une plateforme nommée _Loveboating_ sur qualif:
 _En s'inspirant de microsites existants._
 * Site
 * SiteConfiguration
-* SiteTheme
+* SiteTheme  
+
+Depuis la correction des problèmes de loader edx (voir [wiki](https://github.com/weuplearning/edx-platform/wiki/Processus-de-loader-des-th%C3%A8mes-edx)), créer le dossier course-experience et les templates html suivants :  
+
+Récupérer dans /edx/app/edxapp/edx-platform/openedx/features/course_experience/templates/course_experience les templates suivants :  
+* course-dates-fragement.html
+* course-messages-fragment.html
+* course-sock-fragment.html
+* course-outline-fragment.html
+* course-home-fragment.html
+
+`mkdir -p /edx/app/edxapp/edx-themes/<microsite_name>/lms/templates/course_experience`  
+
+Et coller les 5 templates dans ce dossier 
 
 ### Personnalisation du microsite (theming):
 [Documentation Open EDX](https://edx.readthedocs.io/projects/edx-installing-configuring-and-running/en/open-release-koa.master/configuration/changing_appearance/theming/create_theme.html)
