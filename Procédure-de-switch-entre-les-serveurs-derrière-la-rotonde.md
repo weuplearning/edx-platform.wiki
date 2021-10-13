@@ -1,4 +1,4 @@
-        `ssh tic`  
+        `ssh tic` 
 	`ssh rotonde`  
 	`sudo /etc/nginx/sites-enable`   
 
