@@ -87,16 +87,16 @@ Il suffit de créer le fichier: \
 #### 2. Personnalisation des fichiers css et js :  
 
 * CSS :  
-dans static créer dossier css  
-`<link rel="stylesheet" type="text/css" href="${static.url('loveboating/css/extra/index.css')}" />`  
+dans static créer dossier css/extra  
+`<link rel="stylesheet" type="text/css" href="${static.url('<nom_du_microsite>/css/extra/<nom_du_fichier>.css')}" />`  
 
 * JS :  
 Dans static créer  dossier js  
-`<script src="${static.url('loveboating/js/test.js')}"></script>`  
+`<script src="${static.url('<nom_du_microsite>/js/<nom_du_fichier>.js')}"></script>`  
 
 * Dashboard :  
 Dans static créer  dossier wul_apps  
-`<script src="${static.url('loveboating/js/test.js')}"></script>` 
+`<script src="${static.url('<nom_du_microsite>/js/<nom_du_hash>.js')}"></script>` 
 
 
 
