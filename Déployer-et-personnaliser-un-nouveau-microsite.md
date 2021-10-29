@@ -88,15 +88,15 @@ Il suffit de créer le fichier: \
 
 * CSS :  
 dans static créer dossier css/extra  
-`<link rel="stylesheet" type="text/css" href="${static.url('<nom_du_microsite>/css/extra/<nom_du_fichier>.css')}" />`  
+`<link rel="stylesheet" type="text/css" href="${static.url('<microsite_name>/css/extra/<file_name>.css')}" />`  
 
 * JS :  
 Dans static créer  dossier js  
-`<script src="${static.url('<nom_du_microsite>/js/<nom_du_fichier>.js')}"></script>`  
+`<script src="${static.url('<microsite_name>/js/<file_name>.js')}"></script>`  
 
 * Dashboard :  
 Dans static créer  dossier wul_apps  
-`<script src="${static.url('<nom_du_microsite>/js/<nom_du_hash>.js')}"></script>` 
+`<script src="${static.url('<microsite_name>/js/<hash_name>.js')}"></script>` 
 
 
 
