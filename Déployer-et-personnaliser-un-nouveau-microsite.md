@@ -82,4 +82,21 @@ Par exemple, pour modifier le fichier : \
 `/edx/app/edxapp/edx-platform/openedx/features/course_experience/templates/course_experience/course-home-fragment.html`
 
 Il suffit de créer le fichier: \
-`/edx/app/edxapp/edx-themes/<microsite_name>/lms/templates/course_experience/course-home-fragment.html`
+`/edx/app/edxapp/edx-themes/<microsite_name>/lms/templates/course_experience/course-home-fragment.html`  
+
+#### 2. Personnalisation des fichiers css et js :  
+
+* CSS :  
+dans static créer dossier css  
+`<link rel="stylesheet" type="text/css" href="${static.url('loveboating/css/extra/index.css')}" />`  
+
+* JS :  
+Dans static créer  dossier js  
+`<script src="${static.url('loveboating/js/test.js')}"></script>`  
+
+* Dashboard :  
+Dans static créer  dossier wul_apps  
+`<script src="${static.url('loveboating/js/test.js')}"></script>` 
+
+
+
