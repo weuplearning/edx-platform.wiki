@@ -31,7 +31,14 @@ Récupérer dans /edx/app/edxapp/edx-platform/openedx/features/course_experience
 
 `mkdir -p /edx/app/edxapp/edx-themes/<microsite_name>/lms/templates/course_experience`  
 
-Et coller les 5 templates dans ce dossier 
+Et coller les 5 templates dans ce dossier
+
+#### mail d'inscription via le wul_dashboard  
+S'inspirer de :  
+
+`/edx/app/edxapp/edx-themes/deeptechforbusiness/lms/templates/instructor/edx_ace`  
+
+et copier/coller les fichiers dans le nouveau microsite
 
 ### Personnalisation du microsite (theming):
 [Documentation Open EDX](https://edx.readthedocs.io/projects/edx-installing-configuring-and-running/en/open-release-koa.master/configuration/changing_appearance/theming/create_theme.html)
