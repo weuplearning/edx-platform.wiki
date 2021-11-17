@@ -1,6 +1,6 @@
-        `ssh tic` 
+        `ssh tic`
 	`ssh rotonde`  
-	`sudo /etc/nginx/sites-enable`   
+	`cd /etc/nginx/sites-enabled/`   
 
 # 	basculer un site vers le 2e serveur pour test :
 
