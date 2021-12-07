@@ -23,7 +23,7 @@ _En s'inspirant de microsites existants._
 Depuis la correction des problèmes de loader edx (voir [wiki](https://github.com/weuplearning/edx-platform/wiki/Processus-de-loader-des-th%C3%A8mes-edx)), créer le dossier course-experience et les templates html suivants :  
 
 Récupérer dans /edx/app/edxapp/edx-platform/openedx/features/course_experience/templates/course_experience les templates suivants :  
-* course-dates-fragement.html
+* course-dates-fragment.html
 * course-messages-fragment.html
 * course-sock-fragment.html
 * course-outline-fragment.html
