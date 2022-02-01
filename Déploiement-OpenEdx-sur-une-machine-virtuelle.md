@@ -232,6 +232,13 @@ Plus d'infos sur [docs.github.com](https://docs.github.com/en/github/collaborati
 
 ### Problèmes possibles
 
+**errno: -13**  :  
+
+`Error: EACCES: permission denied, open '/edx/var/edxapp/staticfiles/webpack-stats.json'`  
+Le dossier staticfiles et son contenu est en root:  
+
+`sudo chown -R edxapp:edxapp /edx/var/edxapp/staticfiles/ `
+
 **ModuleNotFoundError** : installer le module avec pip install (procédure documentée dans méthodes utiles)  
 
 Après la première mise à jour d'edx-plateform, la BDD ne sera pas probablement plus à jour des modèles Django. Si un messager d'erreur de ce type apparait dans les logs :  
