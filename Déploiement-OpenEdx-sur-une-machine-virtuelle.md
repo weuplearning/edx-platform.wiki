@@ -93,7 +93,32 @@ _L'installation dure environ 1 heure_ : elle s'achève avec ce type de message *
 ### Erreur tmux
 L'installation dans un tmux peut poser des soucis à l'installation ! Si c'est le cas refaire l'installation sans tmux.
 
+### Erreur NO_PUBKEY  
+
+`fatal: [localhost]: FAILED! => {"changed": false, "msg": "Failed to update apt cache: W:Updating from such a repository can't be done securely, and is therefore disabled by default., W:See apt-secure(8) manpage for repository creation and user configuration details., W:GPG error: http://repo.mysql.com/apt//ubuntu bionic InRelease: The following signatures couldn't be verified because the public key is not available: NO_PUBKEY 467B942D3A79BD29, E:The repository 'http://repo.mysql.com/apt//ubuntu bionic InRelease' is not signed."`  
+
+faire :  
+
+`apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 467B942D3A79BD29`  
+
+### Erreur certs
+
+`fatal: [localhost]: FAILED! => {"changed": false, "cmd": "/edx/app/supervisor/venvs/supervisor/bin/supervisorctl -c /edx/app/supervisor/supervisord.conf start certs", "msg": "", "rc": 7, "stderr": "", "stderr_lines": [], "stdout": "certs: ERROR (spawn error)\n",  `
+ou  
+`fatal: [localhost]: FAILED! => {"changed": false, "msg": "certs: ERROR (already started)\n"}`  
+
+Voir les logs sur   
+
+`/edx/var/log/supervisor/certs-stderr.log`  
+
+qui indique de nombreuses erreurs sur ce fichier :  
+
+`/edx/app/certs/venvs/certs/lib/python3.8/site-packages/path.py`  
+
+Solution : récupérer le même fichier déjà existant sur un autre serveur et le remplacer.   
+
 ### Erreur "No space left on device"
+ 
 `df -h` dans le terminal pour connaitre l'espace disque  
 
 Si :  
