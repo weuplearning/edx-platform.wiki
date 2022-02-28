@@ -1,1 +1,0 @@
-Lien vers le [github](https://github.com/WMaksim/edx-platform/wiki/R%C3%A9plication-de-BDD-MongoDB-et-MySQL) de Maksim
