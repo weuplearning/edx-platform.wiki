@@ -4,14 +4,14 @@
 `ssh lb0` \
 `sudo ./deploySSL_v2.sh <platform_ip> https <microsite_name>.<platform_domain> www.<microsite_name>.<platform_domain>`
 
-Par exemple, pour créer une plateforme nommée _Loveboating_ sur qualif:
+Par exemple, pour créer une plateforme nommée _Loveboating_ sur qualif:  
 `sudo ./deploySSL_v2.sh 178.33.109.213 https loveboating.koa.qualif.dev www.loveboating.koa.qualif.dev`
 
 #### 2. Créer le dossier dans edx-themes :
-`mkdir /edx/app/edxapp/edx-themes/<microsite_name>`\
+`sudo mkdir /edx/app/edxapp/edx-themes/<microsite_name>`\
 `cd /edx/app/edxapp/edx-themes/<microsite_name>`\
-`git init`\
-`sudo git remote add origin https://github.com/weuplearning/edx-themes.git`\
+`sudo git init`\
+`sudo git remote add origin https://tmabase:<token>@github.com/weuplearning/edx-themes.git`\
 `sudo git checkout -b <microsite_name>`
 
 #### 3. Depuis l'admin Django, créer les instances suivantes :
@@ -22,7 +22,7 @@ _En s'inspirant de microsites existants._
 
 Depuis la correction des problèmes de loader edx (voir [wiki](https://github.com/weuplearning/edx-platform/wiki/Processus-de-loader-des-th%C3%A8mes-edx)), créer le dossier course-experience et les templates html suivants :  
 
-Récupérer dans /edx/app/edxapp/edx-platform/openedx/features/course_experience/templates/course_experience les templates suivants :  
+Récupérer dans `/edx/app/edxapp/edx-platform/openedx/features/course_experience/templates/course_experience/` les templates suivants :  
 * course-dates-fragment.html
 * course-messages-fragment.html
 * course-sock-fragment.html
@@ -31,9 +31,12 @@ Récupérer dans /edx/app/edxapp/edx-platform/openedx/features/course_experience
 
 `mkdir -p /edx/app/edxapp/edx-themes/<microsite_name>/lms/templates/course_experience`  
 
-Et coller les 5 templates dans ce dossier
+Et coller les templates dans ce dossier  
+  
+_exemple_:  
+`cp /edx/app/edxapp/edx-platform/openedx/features/course_experience/templates/course_experience/course-dates-fragment.html /edx/app/edxapp/edx-themes/<microsite_name>/lms/templates/course_experience`
 
-#### mail d'inscription via le wul_dashboard  
+#### 4. Mail d'inscription via le wul_dashboard  
 S'inspirer de :  
 
 `/edx/app/edxapp/edx-themes/deeptechforbusiness/lms/templates/instructor/edx_ace`  
@@ -46,7 +49,7 @@ et copier/coller les fichiers dans le nouveau microsite
 * Se rendre dans le thème du microsite, précédemment créé : \
 `cd /edx/app/edxapp/edx-themes/<microsite_name>`
 
-_Il est donc possible de personnaliser le style, les templates et images d'un microsite a partir de ce dossier, en respectant certaines règles d'arborescence._
+_Il est donc possible de personnaliser le style, les templates et images d'un microsite à partir de ce dossier, en respectant certaines règles d'arborescence._
 
 #### 1. Personnalisation des couleurs / fonts / images :
 _Documentation sur le theming [Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/theming/)_
@@ -74,7 +77,8 @@ _Il est possible de compiler uniquement les statics du microsite en question via
 
 version courte : \
 `sudo -H -u edxapp bash`\
-`cd ~/edx-platform && source /edx/app/edxapp/edxapp_env && paver update_assets lms --settings=production --themes=<microsite_name> && exit && sudo /edx/bin/supervisorctl restart lms:`
+`cd ~/edx-platform && source /edx/app/edxapp/edxapp_env && paver update_assets lms --settings=production --themes=<microsite_name> && exit`  
+`sudo /edx/bin/supervisorctl restart lms:`
 
 * L'ajout de nouvelles images se fait dans le dossier suivant:
 `/edx/app/edxapp/edx-themes/<microsite_name>/lms/static/images`
@@ -83,7 +87,7 @@ _Et nécessite également une compilation._
 
 #### 2. Personnalisation des templates html :
 
-* Les templates a modifier doivent être places dans le dossier `/edx/app/edxapp/edx-themes/<microsite_name>/lms/templates`, en respectant leur arborescence depuis le dossier templates du fichier original:
+* Les templates à modifier doivent être placés dans le dossier `/edx/app/edxapp/edx-themes/<microsite_name>/lms/templates`, en respectant leur arborescence depuis le dossier templates du fichier original:
 
 Par exemple, pour modifier le fichier : \
 `/edx/app/edxapp/edx-platform/openedx/features/course_experience/templates/course_experience/course-home-fragment.html`
@@ -94,15 +98,15 @@ Il suffit de créer le fichier: \
 #### 2. Personnalisation des fichiers css et js :  
 
 * CSS :  
-dans static créer dossier css/extra  
+dans static créer un dossier css/extra  
 `<link rel="stylesheet" type="text/css" href="${static.url('<microsite_name>/css/extra/<file_name>.css')}" />`  
 
 * JS :  
-Dans static créer  dossier js  
+Dans static créer un dossier js  
 `<script src="${static.url('<microsite_name>/js/<file_name>.js')}"></script>`  
 
 * Dashboard :  
-Dans static créer  dossier wul_apps  
+Dans static créer un dossier wul_apps  
 `<script src="${static.url('<microsite_name>/js/<hash_name>.js')}"></script>` 
 
 
