@@ -9,10 +9,15 @@ Par exemple, pour créer une plateforme nommée _Loveboating_ sur qualif:
 
 #### 2. Créer le dossier dans edx-themes :
 `sudo mkdir /edx/app/edxapp/edx-themes/<microsite_name>`\
+Puis on change les droits du répertoire en question pour eviter des problèmes par la suite :
+`sudo chown edxapp:ubuntu <microsite_name>/`\
+`sudo chmod 775 <microsite_name>/`\
+(On peut vérifier que les droits sont bien alignés avec les autres dossiers microsite en faisant `ls -l`\ dans le répertoire des microsites)
+Puis on se place dans le répertoire du microsite créé :
 `cd /edx/app/edxapp/edx-themes/<microsite_name>`\
-`sudo git init`\
-`sudo git remote add origin https://tmabase:<token>@github.com/weuplearning/edx-themes.git`\
-`sudo git checkout -b <microsite_name>`
+`git init`\
+`git remote add origin https://tmabase:<token>@github.com/weuplearning/edx-themes.git`\
+`git checkout -b <microsite_name>`
 
 #### 3. Depuis l'admin Django, créer les instances suivantes :
 _En s'inspirant de microsites existants._
