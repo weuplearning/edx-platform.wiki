@@ -9,7 +9,7 @@ Par exemple, pour créer une plateforme nommée _Loveboating_ sur qualif:
 
 #### 2. Créer le dossier dans edx-themes :
 `sudo mkdir /edx/app/edxapp/edx-themes/<microsite_name>`\
-Puis on change les droits du répertoire en question pour eviter des problèmes par la suite :
+# Puis on change les droits du répertoire en question pour eviter des problèmes par la suite :
 `sudo chown edxapp:ubuntu <microsite_name>/`\
 `sudo chmod 775 <microsite_name>/`\
 (On peut vérifier que les droits sont bien alignés avec les autres dossiers microsite en faisant `ls -l`\ dans le répertoire des microsites)
