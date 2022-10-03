@@ -8,7 +8,7 @@ Par exemple, pour créer une plateforme nommée _Loveboating_ sur qualif:
 `sudo ./deploySSL_v2.sh 178.33.109.213 https loveboating.koa.qualif.dev www.loveboating.koa.qualif.dev`
 
 #### 2. Créer le dossier dans edx-themes :
-`sudo mkdir /edx/app/edxapp/edx-themes/<microsite_name>`\
+`sudo mkdir /edx/app/edxapp/edx-themes/<microsite_name>`
 ##### Puis on change les droits du répertoire en question pour eviter des problèmes par la suite :
 `sudo chown edxapp:ubuntu <microsite_name>/`\
 `sudo chmod 775 <microsite_name>/`\
