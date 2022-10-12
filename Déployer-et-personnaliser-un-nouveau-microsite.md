@@ -21,7 +21,7 @@ _(On peut vérifier que les droits sont bien alignés avec les autres dossiers m
 
 #### 3. Depuis l'admin Django, créer les instances suivantes :
 _En s'inspirant de microsites existants._
-* Site
+* Sites
 * SiteConfiguration
 * SiteTheme  
 
